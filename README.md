@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 165 AI apps across 11 categories**
+**Total: 162 AI apps across 11 categories**
 
 ## Contents
 
@@ -57,17 +57,14 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Cursor](https://cursor.com/)**: AI-first code editor built for multi-file agentic editing.
 - **[Devin](https://devin.ai/)**: Autonomous AI software engineer that completes tasks from issue to PR.
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Google's open-source terminal agent with a 1M-token context window.
-- **[Gemini Code Assist](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals)**: Google's AI coding assistant with IDE completions, chat, and a CLI.
 - **[GitHub Copilot](https://github.com/features/copilot)**: Real-time code suggestions across editors and IDEs.
 - **[Kilo Code](https://kilo.ai/)**: Open-source editor agent spanning VS Code, JetBrains, and CLI with 500+ models.
 - **[Lovable](https://lovable.dev/)**: AI app builder that turns natural-language descriptions into full-stack web apps.
 - **[OpenAI Codex](https://openai.com/codex/)**: OpenAI's coding agent that reads repos, edits code, and opens PRs.
 - **[Qodo](https://www.qodo.ai/)**: AI platform for test generation, code review, and PR quality.
 - **[Replit Agent](https://replit.com/ai)**: Browser-based AI platform that builds and deploys apps from prompts.
-- **[Roo Code](https://roocode.com/)**: Open-source VS Code agent with role-based modes (Code, Architect, Debug).
 - **[Sandscale](https://sandscale.dev/)**: Hosted Firecracker microVM sandboxes where AI coding agents run code, reachable over a remote MCP server with per-tool policies and an audit log.
 - **[v0](https://v0.app/)**: Generative UI tool that turns prompts into production-ready React/Next.js code.
-- **[Windsurf](https://windsurf.com/)**: Agentic IDE with Cascade for planning and executing multi-step changes.
 - **[YYLO](https://github.com/yylo-dev/yylo)**: Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
 
 ## AI Search & Research
